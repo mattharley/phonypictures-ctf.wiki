@@ -44,3 +44,9 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 ## Social Engineering
 * Emails?
 
+## [Users - LinkedOut](Users)
+* Static Page
+* Boss Bossington (Executive VP)
+* Nerdy McNerd (IT Guy)
+* Hero (Hacker and graduate)
+* Shy Introvert (Personal Assistant to Boss)
