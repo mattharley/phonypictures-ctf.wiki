@@ -1,6 +1,6 @@
 Welcome to the phonypictures-ctf wiki!
 
-## SQL Injection
+## [SQL Injection](SQL Injection)
 Amazone.com website. Need to extract username and password for the IT guy. Very simple SQL database with `products` and `users` tables. The search field doesn't sanitise its inputs when it runs a:
 
 ```
