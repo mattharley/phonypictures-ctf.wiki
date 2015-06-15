@@ -71,3 +71,9 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 * Shy Introvert (Personal Assistant to Boss)
 
 ## [Docker](Docker)
+
+## VirtualBox
+```
+username: ubuntu
+password: reverse
+```
