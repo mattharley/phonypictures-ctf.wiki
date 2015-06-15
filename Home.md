@@ -74,6 +74,11 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 
 ## VirtualBox
 ```
+hero
+zer02her0
+```
+
+```
 username: ubuntu
 password: reverse
 ```
