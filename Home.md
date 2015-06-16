@@ -88,3 +88,8 @@ VBoxManage --nologo guestproperty get "Ubuntu 15 Clean" /VirtualBox/GuestInfo/Ne
 hero
 zer02her0
 ```
+
+```
+nerdy
+l33t
+```
