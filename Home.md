@@ -95,6 +95,7 @@ l33t
 ### Selenium
 * `sudo apt-get install default-jre`
 * http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless
+* http://www.installationpage.com/selenium/how-to-run-selenium-headless-firefox-in-ubuntu/
 
 ## [Docker](Docker)
 
