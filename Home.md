@@ -70,8 +70,6 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 * Hero (Hacker and graduate)
 * Shy Introvert (Personal Assistant to Boss)
 
-## [Docker](Docker)
-
 ## VirtualBox
 
 ### Choose Host-Only Adapater
@@ -92,4 +90,18 @@ zer02her0
 ```
 nerdy
 l33t
+```
+
+## [Docker](Docker)
+
+### SSH
+```
+root
+b!gb0ss
+```
+
+### FTP
+```
+root
+ca4ptur3d
 ```
