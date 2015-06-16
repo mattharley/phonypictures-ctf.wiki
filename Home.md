@@ -73,6 +73,17 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 ## [Docker](Docker)
 
 ## VirtualBox
+
+### Using host-only Adapter
+```
+ifconfig
+# e.g.
+vboxnet0: flags=8943<UP,BROADCAST,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
+	ether 0a:00:27:00:00:00 
+	inet 192.168.59.3 netmask 0xffffff00 broadcast 192.168.59.255
+```
+
+### Using NAT
 ```
 # get all of the virtual machines on your host:
 VBoxManage list vms
