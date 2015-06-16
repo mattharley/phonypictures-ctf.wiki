@@ -74,6 +74,12 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 
 ## VirtualBox
 ```
+# get all of the virtual machines on your host:
+VBoxManage list vms
+
+# find ip address of our ctf machine
+VBoxManage --nologo guestproperty get "Ubuntu 15 Clean" /VirtualBox/GuestInfo/Net/1/V4/IP
+```
 hero
 zer02her0
 ```
