@@ -74,28 +74,17 @@ Watch passing traffic (on something like wireshark). Find a session cookie for F
 
 ## VirtualBox
 
-### Using host-only Adapter
-```
-ifconfig
-# e.g.
-vboxnet0: flags=8943<UP,BROADCAST,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
-	ether 0a:00:27:00:00:00 
-	inet 192.168.59.3 netmask 0xffffff00 broadcast 192.168.59.255
-```
-
-### Using NAT
+### Choose Host-Only Adapater
 ```
 # get all of the virtual machines on your host:
 VBoxManage list vms
 
 # find ip address of our ctf machine
-VBoxManage --nologo guestproperty get "Ubuntu 15 Clean" /VirtualBox/GuestInfo/Net/1/V4/IP
+VBoxManage --nologo guestproperty get "Ubuntu 15 Clean" /VirtualBox/GuestInfo/Net/0/V4/IP
+```
+
+### SSH
 ```
 hero
 zer02her0
-```
-
-```
-username: ubuntu
-password: reverse
 ```
