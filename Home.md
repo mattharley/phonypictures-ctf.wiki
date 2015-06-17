@@ -19,8 +19,8 @@ SELECT * FROM products WHERE name LIKE "blah";
 Use the IT guy's password to do an SSL tunnel into the company intranet. 
 
 ```
-ssh -f nerdy@192.168.59.104 -L 5000:127.0.0.1:5000 -N
-ssh -f nerdy@192.168.59.104 -L 5001:127.0.0.1:5001 -N
+ssh -f nerdy@192.168.59.104 -L 5000:172.17.42.1:5000 -N
+ssh -f nerdy@192.168.59.104 -L 5001:172.17.42.1:5001 -N
 ```
 
 and to kill
