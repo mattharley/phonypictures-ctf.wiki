@@ -19,7 +19,14 @@ SELECT * FROM products WHERE name LIKE "blah";
 Use the IT guy's password to do an SSL tunnel into the company intranet. 
 
 ```
-ssh -f itguy@phonypictures.com -L 8000:intranet.phonypictures.com:80 -N
+ssh -f nerdy@192.168.59.104 -L 5000:127.0.0.1:5000 -N
+```
+
+and to kill
+
+```
+ps aux | grep 5000
+kill XXXXX
 ```
 
 ## XSS (Persistent)
