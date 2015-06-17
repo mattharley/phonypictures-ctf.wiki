@@ -1,5 +1,18 @@
 Welcome to the phonypictures-ctf wiki!
 
+## Architecutre & Ports
+```
+Ubuntu VM (e.g. 192.168.59.104)
+22 - SSH
+7000 - LinkedOut
+8000 - Amazone
+
+Docker (e.g. 172.17.42.1)
+5000 - Intranet Forum 
+5001 - Capture - POST username,password to write to the page
+5002 - SSH 
+```
+
 ## [SQL Injection](SQL Injection)
 Amazone.com website. Need to extract username and password for the IT guy. Very simple SQL database with `products` and `users` tables. The search field doesn't sanitise its inputs when it runs a:
 
