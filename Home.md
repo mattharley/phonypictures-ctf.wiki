@@ -117,10 +117,3 @@ b!gb0ss
 ```
 ssh -p 5002 root@172.17.42.1
 ```
-
-
-### FTP
-```
-root
-ca4ptur3d
-```
