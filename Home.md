@@ -97,6 +97,8 @@ l33t
 * http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless
 * http://www.installationpage.com/selenium/how-to-run-selenium-headless-firefox-in-ubuntu/
 
+**DONT CALL YOUR PYTHON FILE `selenium.py` !!!!**
+
 ## [Docker](Docker)
 
 ### SSH
