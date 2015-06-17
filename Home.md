@@ -7,10 +7,15 @@ Ubuntu VM (e.g. 192.168.59.104)
 7000 - LinkedOut
 8000 - Amazone
 
+hero / zer02her0 - what i used to create everything
+nerdy / l33t - use for ssh
+
 Docker (e.g. 172.17.42.1)
 5000 - Intranet Forum 
 5001 - Capture - POST username,password to write to the page
 5002 - SSH 
+
+root / b!gb0ss
 ```
 
 ## [SQL Injection](SQL Injection)
