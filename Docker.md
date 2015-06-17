@@ -2,9 +2,9 @@
 
 ```
 cd docker-linkedout 
-docker build -t mattharley/linkedout .
-docker run -a stdin -a stdout -i -t -p 5000:5000 mattharley/linkedout /bin/bash
-docker run -p 5000:5000 mattharley/linkedout
+docker build -t phony/intranet .
+docker run -a stdin -a stdout -i -t -p 5000:5000 phony/intranet /bin/bash
+docker run -p 5000:5000 phony/intranet
 docker exec -i -t adbf75b301e1 /bin/bash
 ```
 
